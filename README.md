@@ -1,6 +1,6 @@
 # Amp Kiosk (Android)
 
-A minimal Android wrapper around the Amp dashboard: one fullscreen WebView
+A minimal Android wrapper around the Spotify dashboard: one fullscreen WebView
 instance, nothing else. Specifically made for old and very low-end devices/tablets to give them another life.
 
 Targets Android 10 (API 29), works down to API 24, and has no dependency
