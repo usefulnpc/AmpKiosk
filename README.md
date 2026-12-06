@@ -165,3 +165,6 @@ know how to get back out if you ever need to.
   and a dedicated device-admin policy). Screen pinning covers the common
   case; device-owner mode is a further step if you ever need the status
   bar fully locked down too.
+
+## Author
+- usefulnpc (@usefulnpc) : creator of this repo
