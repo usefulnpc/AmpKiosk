@@ -170,4 +170,4 @@ know how to get back out if you ever need to.
 - usefulnpc ([@usefulnpc](https://github.com/usefulnpc)) : creator of this repo
 
 ## Lincense
-- licensed under the GNU General Public License v3.0 (GPL-3.0).
+- licensed under the MIT + NO CLAUDE (MITNC 1.0)
